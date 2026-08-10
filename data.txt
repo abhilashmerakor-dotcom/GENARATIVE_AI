@@ -1,0 +1,1001 @@
+id,algorithm,dataset,accuracy,status
+1,AdaBoost,Dataset_1,88.65,Completed
+2,Random Forest,Dataset_2,89.09,Completed
+3,AdaBoost,Dataset_3,96.18,Completed
+4,AdaBoost,Dataset_4,77.6,Completed
+5,Logistic Regression,Dataset_5,82.2,Completed
+6,KNN,Dataset_6,72.66,Completed
+7,Decision Tree,Dataset_7,94.65,Completed
+8,Random Forest,Dataset_8,83.57,Completed
+9,AdaBoost,Dataset_9,80.56,Completed
+10,Logistic Regression,Dataset_10,73.15,Completed
+11,SVM,Dataset_11,80.35,Completed
+12,Decision Tree,Dataset_12,76.6,Completed
+13,AdaBoost,Dataset_13,75.49,Completed
+14,Linear Regression,Dataset_14,73.91,Completed
+15,SVM,Dataset_15,79.15,Completed
+16,Random Forest,Dataset_16,74.73,Completed
+17,Decision Tree,Dataset_17,75.63,Completed
+18,KNN,Dataset_18,80.8,Completed
+19,SVM,Dataset_19,89.96,Completed
+20,Logistic Regression,Dataset_20,94.31,Completed
+21,Naive Bayes,Dataset_21,93.32,Completed
+22,Random Forest,Dataset_22,82.51,Completed
+23,Naive Bayes,Dataset_23,75.09,Completed
+24,Naive Bayes,Dataset_24,78.09,Completed
+25,XGBoost,Dataset_25,84.44,Completed
+26,Logistic Regression,Dataset_26,93.79,Completed
+27,AdaBoost,Dataset_27,76.2,Completed
+28,KNN,Dataset_28,72.46,Completed
+29,Decision Tree,Dataset_29,85.51,Completed
+30,Naive Bayes,Dataset_30,97.62,Completed
+31,KNN,Dataset_31,98.92,Completed
+32,Linear Regression,Dataset_32,86.48,Completed
+33,SVM,Dataset_33,79.7,Completed
+34,AdaBoost,Dataset_34,81.28,Completed
+35,Random Forest,Dataset_35,97.08,Completed
+36,Linear Regression,Dataset_36,88.06,Completed
+37,SVM,Dataset_37,96.58,Completed
+38,Random Forest,Dataset_38,89.49,Completed
+39,SVM,Dataset_39,71.6,Completed
+40,Decision Tree,Dataset_40,88.24,Completed
+41,XGBoost,Dataset_41,89.08,Completed
+42,Random Forest,Dataset_42,73.24,Completed
+43,AdaBoost,Dataset_43,75.86,Completed
+44,AdaBoost,Dataset_44,74.82,Completed
+45,KNN,Dataset_45,70.99,Completed
+46,Naive Bayes,Dataset_46,88.14,Completed
+47,Decision Tree,Dataset_47,74.67,Completed
+48,SVM,Dataset_48,77.78,Completed
+49,Linear Regression,Dataset_49,74.5,Completed
+50,Logistic Regression,Dataset_50,91.92,Completed
+51,Decision Tree,Dataset_51,98.82,Completed
+52,Decision Tree,Dataset_52,82.69,Completed
+53,Random Forest,Dataset_53,76.24,Completed
+54,Gradient Boosting,Dataset_54,84.2,Completed
+55,SVM,Dataset_55,91.82,Completed
+56,Decision Tree,Dataset_56,90.6,Completed
+57,Linear Regression,Dataset_57,71.65,Completed
+58,KNN,Dataset_58,70.35,Completed
+59,KNN,Dataset_59,89.0,Completed
+60,Logistic Regression,Dataset_60,98.65,Completed
+61,Naive Bayes,Dataset_61,84.91,Completed
+62,Logistic Regression,Dataset_62,73.02,Completed
+63,XGBoost,Dataset_63,70.59,Completed
+64,Random Forest,Dataset_64,98.42,Completed
+65,KNN,Dataset_65,77.22,Completed
+66,Decision Tree,Dataset_66,82.44,Completed
+67,Linear Regression,Dataset_67,86.64,Completed
+68,Naive Bayes,Dataset_68,75.11,Completed
+69,Linear Regression,Dataset_69,72.03,Completed
+70,AdaBoost,Dataset_70,85.55,Completed
+71,Gradient Boosting,Dataset_71,94.01,Completed
+72,Logistic Regression,Dataset_72,87.19,Completed
+73,XGBoost,Dataset_73,89.68,Completed
+74,XGBoost,Dataset_74,91.12,Completed
+75,KNN,Dataset_75,75.79,Completed
+76,Decision Tree,Dataset_76,74.83,Completed
+77,Decision Tree,Dataset_77,81.76,Completed
+78,XGBoost,Dataset_78,85.94,Completed
+79,Gradient Boosting,Dataset_79,92.59,Completed
+80,SVM,Dataset_80,86.23,Completed
+81,Linear Regression,Dataset_81,88.87,Completed
+82,Decision Tree,Dataset_82,77.79,Completed
+83,Decision Tree,Dataset_83,70.8,Completed
+84,SVM,Dataset_84,95.78,Completed
+85,Linear Regression,Dataset_85,77.08,Completed
+86,Linear Regression,Dataset_86,70.07,Completed
+87,Gradient Boosting,Dataset_87,71.92,Completed
+88,AdaBoost,Dataset_88,72.13,Completed
+89,Naive Bayes,Dataset_89,98.58,Completed
+90,Decision Tree,Dataset_90,78.36,Completed
+91,AdaBoost,Dataset_91,76.75,Completed
+92,Linear Regression,Dataset_92,78.2,Completed
+93,AdaBoost,Dataset_93,84.0,Completed
+94,SVM,Dataset_94,84.06,Completed
+95,Gradient Boosting,Dataset_95,84.72,Completed
+96,AdaBoost,Dataset_96,98.06,Completed
+97,Logistic Regression,Dataset_97,85.27,Completed
+98,Gradient Boosting,Dataset_98,79.96,Completed
+99,SVM,Dataset_99,84.91,Completed
+100,XGBoost,Dataset_100,93.29,Completed
+101,XGBoost,Dataset_101,92.03,Completed
+102,Logistic Regression,Dataset_102,92.45,Completed
+103,AdaBoost,Dataset_103,77.72,Completed
+104,XGBoost,Dataset_104,95.48,Completed
+105,Random Forest,Dataset_105,91.88,Completed
+106,Random Forest,Dataset_106,85.43,Completed
+107,Gradient Boosting,Dataset_107,77.47,Completed
+108,AdaBoost,Dataset_108,75.19,Completed
+109,AdaBoost,Dataset_109,87.04,Completed
+110,Naive Bayes,Dataset_110,89.12,Completed
+111,Gradient Boosting,Dataset_111,82.2,Completed
+112,Linear Regression,Dataset_112,90.01,Completed
+113,XGBoost,Dataset_113,95.53,Completed
+114,Logistic Regression,Dataset_114,79.62,Completed
+115,Linear Regression,Dataset_115,93.68,Completed
+116,Random Forest,Dataset_116,86.98,Completed
+117,SVM,Dataset_117,72.86,Completed
+118,Linear Regression,Dataset_118,72.95,Completed
+119,Decision Tree,Dataset_119,80.89,Completed
+120,Random Forest,Dataset_120,75.99,Completed
+121,Random Forest,Dataset_121,70.25,Completed
+122,KNN,Dataset_122,71.86,Completed
+123,KNN,Dataset_123,73.42,Completed
+124,Linear Regression,Dataset_124,96.45,Completed
+125,Naive Bayes,Dataset_125,96.82,Completed
+126,Naive Bayes,Dataset_126,80.35,Completed
+127,XGBoost,Dataset_127,80.37,Completed
+128,Random Forest,Dataset_128,82.04,Completed
+129,XGBoost,Dataset_129,70.69,Completed
+130,Logistic Regression,Dataset_130,70.63,Completed
+131,Linear Regression,Dataset_131,88.85,Completed
+132,SVM,Dataset_132,90.18,Completed
+133,Decision Tree,Dataset_133,77.68,Completed
+134,XGBoost,Dataset_134,83.31,Completed
+135,XGBoost,Dataset_135,88.91,Completed
+136,Logistic Regression,Dataset_136,75.53,Completed
+137,AdaBoost,Dataset_137,77.89,Completed
+138,Linear Regression,Dataset_138,84.96,Completed
+139,Naive Bayes,Dataset_139,82.02,Completed
+140,Logistic Regression,Dataset_140,81.3,Completed
+141,XGBoost,Dataset_141,77.07,Completed
+142,Random Forest,Dataset_142,85.94,Completed
+143,SVM,Dataset_143,88.24,Completed
+144,Logistic Regression,Dataset_144,82.84,Completed
+145,AdaBoost,Dataset_145,85.18,Completed
+146,Linear Regression,Dataset_146,96.58,Completed
+147,Logistic Regression,Dataset_147,70.55,Completed
+148,Gradient Boosting,Dataset_148,80.56,Completed
+149,SVM,Dataset_149,71.31,Completed
+150,Random Forest,Dataset_150,72.39,Completed
+151,Logistic Regression,Dataset_151,71.84,Completed
+152,Logistic Regression,Dataset_152,98.76,Completed
+153,XGBoost,Dataset_153,96.05,Completed
+154,Logistic Regression,Dataset_154,86.68,Completed
+155,Random Forest,Dataset_155,92.68,Completed
+156,Random Forest,Dataset_156,75.35,Completed
+157,XGBoost,Dataset_157,75.48,Completed
+158,AdaBoost,Dataset_158,90.21,Completed
+159,Decision Tree,Dataset_159,93.38,Completed
+160,Decision Tree,Dataset_160,81.21,Completed
+161,SVM,Dataset_161,81.61,Completed
+162,KNN,Dataset_162,75.59,Completed
+163,Logistic Regression,Dataset_163,70.62,Completed
+164,Random Forest,Dataset_164,82.81,Completed
+165,Decision Tree,Dataset_165,84.97,Completed
+166,Decision Tree,Dataset_166,90.06,Completed
+167,AdaBoost,Dataset_167,72.48,Completed
+168,Naive Bayes,Dataset_168,87.04,Completed
+169,SVM,Dataset_169,82.69,Completed
+170,XGBoost,Dataset_170,80.82,Completed
+171,Logistic Regression,Dataset_171,84.98,Completed
+172,KNN,Dataset_172,86.0,Completed
+173,XGBoost,Dataset_173,75.89,Completed
+174,Random Forest,Dataset_174,82.53,Completed
+175,KNN,Dataset_175,91.9,Completed
+176,KNN,Dataset_176,90.41,Completed
+177,Naive Bayes,Dataset_177,75.81,Completed
+178,XGBoost,Dataset_178,73.85,Completed
+179,Random Forest,Dataset_179,89.8,Completed
+180,Logistic Regression,Dataset_180,88.65,Completed
+181,AdaBoost,Dataset_181,98.91,Completed
+182,SVM,Dataset_182,80.25,Completed
+183,SVM,Dataset_183,71.23,Completed
+184,XGBoost,Dataset_184,87.15,Completed
+185,Gradient Boosting,Dataset_185,84.49,Completed
+186,SVM,Dataset_186,85.53,Completed
+187,AdaBoost,Dataset_187,91.99,Completed
+188,KNN,Dataset_188,74.07,Completed
+189,KNN,Dataset_189,75.94,Completed
+190,XGBoost,Dataset_190,98.58,Completed
+191,XGBoost,Dataset_191,94.74,Completed
+192,Linear Regression,Dataset_192,87.79,Completed
+193,AdaBoost,Dataset_193,76.48,Completed
+194,SVM,Dataset_194,87.88,Completed
+195,KNN,Dataset_195,94.03,Completed
+196,AdaBoost,Dataset_196,76.25,Completed
+197,Logistic Regression,Dataset_197,89.81,Completed
+198,Naive Bayes,Dataset_198,94.02,Completed
+199,XGBoost,Dataset_199,90.1,Completed
+200,SVM,Dataset_200,75.32,Completed
+201,XGBoost,Dataset_201,74.41,Completed
+202,Decision Tree,Dataset_202,96.15,Completed
+203,Decision Tree,Dataset_203,85.7,Completed
+204,Naive Bayes,Dataset_204,82.86,Completed
+205,Gradient Boosting,Dataset_205,89.82,Completed
+206,Logistic Regression,Dataset_206,96.58,Completed
+207,XGBoost,Dataset_207,88.24,Completed
+208,AdaBoost,Dataset_208,88.75,Completed
+209,XGBoost,Dataset_209,91.53,Completed
+210,Decision Tree,Dataset_210,97.13,Completed
+211,SVM,Dataset_211,87.74,Completed
+212,Naive Bayes,Dataset_212,96.85,Completed
+213,SVM,Dataset_213,83.13,Completed
+214,Gradient Boosting,Dataset_214,87.61,Completed
+215,Naive Bayes,Dataset_215,73.81,Completed
+216,KNN,Dataset_216,72.35,Completed
+217,KNN,Dataset_217,95.63,Completed
+218,Logistic Regression,Dataset_218,75.77,Completed
+219,Random Forest,Dataset_219,98.11,Completed
+220,AdaBoost,Dataset_220,98.39,Completed
+221,KNN,Dataset_221,95.01,Completed
+222,KNN,Dataset_222,73.67,Completed
+223,Linear Regression,Dataset_223,70.99,Completed
+224,XGBoost,Dataset_224,77.5,Completed
+225,Random Forest,Dataset_225,98.67,Completed
+226,Linear Regression,Dataset_226,96.85,Completed
+227,Decision Tree,Dataset_227,95.02,Completed
+228,AdaBoost,Dataset_228,72.3,Completed
+229,Linear Regression,Dataset_229,72.95,Completed
+230,Naive Bayes,Dataset_230,94.67,Completed
+231,Linear Regression,Dataset_231,90.87,Completed
+232,Logistic Regression,Dataset_232,78.46,Completed
+233,Linear Regression,Dataset_233,86.76,Completed
+234,XGBoost,Dataset_234,81.64,Completed
+235,XGBoost,Dataset_235,89.12,Completed
+236,Naive Bayes,Dataset_236,86.35,Completed
+237,Random Forest,Dataset_237,78.02,Completed
+238,Logistic Regression,Dataset_238,89.65,Completed
+239,Gradient Boosting,Dataset_239,94.59,Completed
+240,Linear Regression,Dataset_240,70.52,Completed
+241,Naive Bayes,Dataset_241,76.37,Completed
+242,SVM,Dataset_242,91.52,Completed
+243,SVM,Dataset_243,94.73,Completed
+244,AdaBoost,Dataset_244,83.39,Completed
+245,Naive Bayes,Dataset_245,75.36,Completed
+246,Linear Regression,Dataset_246,95.68,Completed
+247,SVM,Dataset_247,75.62,Completed
+248,Gradient Boosting,Dataset_248,81.78,Completed
+249,Gradient Boosting,Dataset_249,75.61,Completed
+250,Linear Regression,Dataset_250,96.87,Completed
+251,Naive Bayes,Dataset_251,90.69,Completed
+252,Decision Tree,Dataset_252,85.51,Completed
+253,XGBoost,Dataset_253,73.87,Completed
+254,Decision Tree,Dataset_254,87.76,Completed
+255,Random Forest,Dataset_255,84.05,Completed
+256,Linear Regression,Dataset_256,79.93,Completed
+257,Logistic Regression,Dataset_257,74.14,Completed
+258,Logistic Regression,Dataset_258,95.51,Completed
+259,KNN,Dataset_259,71.51,Completed
+260,AdaBoost,Dataset_260,94.38,Completed
+261,KNN,Dataset_261,81.88,Completed
+262,XGBoost,Dataset_262,86.85,Completed
+263,Gradient Boosting,Dataset_263,94.23,Completed
+264,Logistic Regression,Dataset_264,77.28,Completed
+265,Decision Tree,Dataset_265,84.53,Completed
+266,Logistic Regression,Dataset_266,90.26,Completed
+267,Gradient Boosting,Dataset_267,81.8,Completed
+268,Naive Bayes,Dataset_268,88.86,Completed
+269,KNN,Dataset_269,82.08,Completed
+270,Logistic Regression,Dataset_270,97.62,Completed
+271,KNN,Dataset_271,77.38,Completed
+272,Gradient Boosting,Dataset_272,70.36,Completed
+273,XGBoost,Dataset_273,80.26,Completed
+274,XGBoost,Dataset_274,88.53,Completed
+275,Naive Bayes,Dataset_275,74.52,Completed
+276,Random Forest,Dataset_276,76.63,Completed
+277,Decision Tree,Dataset_277,98.81,Completed
+278,SVM,Dataset_278,82.74,Completed
+279,AdaBoost,Dataset_279,72.63,Completed
+280,AdaBoost,Dataset_280,94.86,Completed
+281,Naive Bayes,Dataset_281,74.91,Completed
+282,Logistic Regression,Dataset_282,88.68,Completed
+283,Naive Bayes,Dataset_283,75.18,Completed
+284,Decision Tree,Dataset_284,84.12,Completed
+285,Naive Bayes,Dataset_285,83.19,Completed
+286,Naive Bayes,Dataset_286,70.37,Completed
+287,Decision Tree,Dataset_287,98.56,Completed
+288,Gradient Boosting,Dataset_288,85.03,Completed
+289,Gradient Boosting,Dataset_289,98.51,Completed
+290,KNN,Dataset_290,97.31,Completed
+291,SVM,Dataset_291,87.87,Completed
+292,Naive Bayes,Dataset_292,72.11,Completed
+293,KNN,Dataset_293,88.66,Completed
+294,Random Forest,Dataset_294,80.81,Completed
+295,Linear Regression,Dataset_295,73.05,Completed
+296,Linear Regression,Dataset_296,81.5,Completed
+297,KNN,Dataset_297,98.65,Completed
+298,Gradient Boosting,Dataset_298,80.49,Completed
+299,Naive Bayes,Dataset_299,93.75,Completed
+300,XGBoost,Dataset_300,75.8,Completed
+301,Linear Regression,Dataset_301,85.92,Completed
+302,AdaBoost,Dataset_302,76.3,Completed
+303,Random Forest,Dataset_303,84.65,Completed
+304,Naive Bayes,Dataset_304,88.76,Completed
+305,Random Forest,Dataset_305,97.47,Completed
+306,Linear Regression,Dataset_306,90.02,Completed
+307,SVM,Dataset_307,89.51,Completed
+308,AdaBoost,Dataset_308,80.36,Completed
+309,Random Forest,Dataset_309,74.12,Completed
+310,XGBoost,Dataset_310,81.2,Completed
+311,Linear Regression,Dataset_311,83.75,Completed
+312,Logistic Regression,Dataset_312,91.85,Completed
+313,KNN,Dataset_313,79.72,Completed
+314,SVM,Dataset_314,85.66,Completed
+315,XGBoost,Dataset_315,72.48,Completed
+316,Random Forest,Dataset_316,84.91,Completed
+317,AdaBoost,Dataset_317,78.56,Completed
+318,KNN,Dataset_318,88.55,Completed
+319,Naive Bayes,Dataset_319,75.11,Completed
+320,Gradient Boosting,Dataset_320,82.28,Completed
+321,Gradient Boosting,Dataset_321,94.39,Completed
+322,Gradient Boosting,Dataset_322,71.71,Completed
+323,AdaBoost,Dataset_323,94.38,Completed
+324,Gradient Boosting,Dataset_324,91.11,Completed
+325,Logistic Regression,Dataset_325,97.52,Completed
+326,Logistic Regression,Dataset_326,80.27,Completed
+327,Decision Tree,Dataset_327,78.05,Completed
+328,Logistic Regression,Dataset_328,94.62,Completed
+329,AdaBoost,Dataset_329,88.27,Completed
+330,Logistic Regression,Dataset_330,92.24,Completed
+331,XGBoost,Dataset_331,83.56,Completed
+332,Linear Regression,Dataset_332,89.61,Completed
+333,Decision Tree,Dataset_333,71.23,Completed
+334,Linear Regression,Dataset_334,86.95,Completed
+335,Gradient Boosting,Dataset_335,71.99,Completed
+336,XGBoost,Dataset_336,81.96,Completed
+337,AdaBoost,Dataset_337,82.41,Completed
+338,XGBoost,Dataset_338,91.32,Completed
+339,AdaBoost,Dataset_339,76.85,Completed
+340,SVM,Dataset_340,82.07,Completed
+341,Decision Tree,Dataset_341,85.47,Completed
+342,SVM,Dataset_342,93.61,Completed
+343,XGBoost,Dataset_343,87.03,Completed
+344,Naive Bayes,Dataset_344,95.86,Completed
+345,XGBoost,Dataset_345,91.43,Completed
+346,Naive Bayes,Dataset_346,86.6,Completed
+347,SVM,Dataset_347,90.36,Completed
+348,XGBoost,Dataset_348,80.93,Completed
+349,KNN,Dataset_349,92.03,Completed
+350,Linear Regression,Dataset_350,78.55,Completed
+351,Linear Regression,Dataset_351,74.64,Completed
+352,Linear Regression,Dataset_352,83.17,Completed
+353,XGBoost,Dataset_353,80.69,Completed
+354,XGBoost,Dataset_354,82.97,Completed
+355,Gradient Boosting,Dataset_355,83.57,Completed
+356,Random Forest,Dataset_356,76.39,Completed
+357,Linear Regression,Dataset_357,76.76,Completed
+358,SVM,Dataset_358,94.96,Completed
+359,Naive Bayes,Dataset_359,75.11,Completed
+360,XGBoost,Dataset_360,90.11,Completed
+361,Logistic Regression,Dataset_361,85.83,Completed
+362,SVM,Dataset_362,88.89,Completed
+363,SVM,Dataset_363,81.48,Completed
+364,Linear Regression,Dataset_364,74.24,Completed
+365,Linear Regression,Dataset_365,89.04,Completed
+366,Linear Regression,Dataset_366,92.98,Completed
+367,Linear Regression,Dataset_367,79.79,Completed
+368,SVM,Dataset_368,81.47,Completed
+369,Linear Regression,Dataset_369,84.81,Completed
+370,Gradient Boosting,Dataset_370,85.95,Completed
+371,AdaBoost,Dataset_371,91.84,Completed
+372,AdaBoost,Dataset_372,84.14,Completed
+373,Logistic Regression,Dataset_373,93.51,Completed
+374,AdaBoost,Dataset_374,84.98,Completed
+375,Logistic Regression,Dataset_375,85.51,Completed
+376,SVM,Dataset_376,92.55,Completed
+377,Gradient Boosting,Dataset_377,78.68,Completed
+378,Gradient Boosting,Dataset_378,80.25,Completed
+379,Naive Bayes,Dataset_379,87.43,Completed
+380,SVM,Dataset_380,80.51,Completed
+381,KNN,Dataset_381,96.58,Completed
+382,Random Forest,Dataset_382,76.74,Completed
+383,XGBoost,Dataset_383,70.01,Completed
+384,Logistic Regression,Dataset_384,85.79,Completed
+385,Naive Bayes,Dataset_385,91.51,Completed
+386,AdaBoost,Dataset_386,84.93,Completed
+387,AdaBoost,Dataset_387,75.86,Completed
+388,Linear Regression,Dataset_388,70.7,Completed
+389,AdaBoost,Dataset_389,76.01,Completed
+390,Naive Bayes,Dataset_390,84.78,Completed
+391,Decision Tree,Dataset_391,92.63,Completed
+392,Random Forest,Dataset_392,70.21,Completed
+393,SVM,Dataset_393,87.01,Completed
+394,Decision Tree,Dataset_394,94.81,Completed
+395,XGBoost,Dataset_395,96.74,Completed
+396,Linear Regression,Dataset_396,80.99,Completed
+397,XGBoost,Dataset_397,76.84,Completed
+398,Linear Regression,Dataset_398,73.23,Completed
+399,Linear Regression,Dataset_399,98.14,Completed
+400,Logistic Regression,Dataset_400,86.75,Completed
+401,AdaBoost,Dataset_401,77.42,Completed
+402,XGBoost,Dataset_402,87.91,Completed
+403,Logistic Regression,Dataset_403,95.84,Completed
+404,AdaBoost,Dataset_404,94.87,Completed
+405,AdaBoost,Dataset_405,73.14,Completed
+406,Gradient Boosting,Dataset_406,78.05,Completed
+407,Random Forest,Dataset_407,95.17,Completed
+408,XGBoost,Dataset_408,82.21,Completed
+409,Linear Regression,Dataset_409,95.26,Completed
+410,XGBoost,Dataset_410,93.23,Completed
+411,Gradient Boosting,Dataset_411,74.13,Completed
+412,Gradient Boosting,Dataset_412,85.78,Completed
+413,Naive Bayes,Dataset_413,72.03,Completed
+414,Naive Bayes,Dataset_414,84.54,Completed
+415,Decision Tree,Dataset_415,77.9,Completed
+416,Decision Tree,Dataset_416,88.09,Completed
+417,SVM,Dataset_417,92.67,Completed
+418,SVM,Dataset_418,83.51,Completed
+419,SVM,Dataset_419,94.87,Completed
+420,Random Forest,Dataset_420,73.45,Completed
+421,SVM,Dataset_421,84.96,Completed
+422,Gradient Boosting,Dataset_422,95.96,Completed
+423,Naive Bayes,Dataset_423,77.69,Completed
+424,Decision Tree,Dataset_424,77.58,Completed
+425,Gradient Boosting,Dataset_425,88.96,Completed
+426,Gradient Boosting,Dataset_426,96.93,Completed
+427,KNN,Dataset_427,70.56,Completed
+428,AdaBoost,Dataset_428,73.79,Completed
+429,AdaBoost,Dataset_429,94.01,Completed
+430,Decision Tree,Dataset_430,70.81,Completed
+431,Gradient Boosting,Dataset_431,74.38,Completed
+432,SVM,Dataset_432,89.82,Completed
+433,Decision Tree,Dataset_433,89.43,Completed
+434,XGBoost,Dataset_434,94.06,Completed
+435,XGBoost,Dataset_435,84.2,Completed
+436,Decision Tree,Dataset_436,76.91,Completed
+437,Gradient Boosting,Dataset_437,90.57,Completed
+438,KNN,Dataset_438,78.45,Completed
+439,Linear Regression,Dataset_439,76.12,Completed
+440,Gradient Boosting,Dataset_440,95.89,Completed
+441,SVM,Dataset_441,78.53,Completed
+442,SVM,Dataset_442,83.96,Completed
+443,KNN,Dataset_443,84.98,Completed
+444,SVM,Dataset_444,90.76,Completed
+445,AdaBoost,Dataset_445,95.94,Completed
+446,Decision Tree,Dataset_446,72.51,Completed
+447,SVM,Dataset_447,89.39,Completed
+448,XGBoost,Dataset_448,73.83,Completed
+449,XGBoost,Dataset_449,97.18,Completed
+450,AdaBoost,Dataset_450,94.6,Completed
+451,Random Forest,Dataset_451,94.83,Completed
+452,Random Forest,Dataset_452,86.6,Completed
+453,Linear Regression,Dataset_453,77.8,Completed
+454,Gradient Boosting,Dataset_454,75.56,Completed
+455,Linear Regression,Dataset_455,88.33,Completed
+456,Random Forest,Dataset_456,77.95,Completed
+457,Linear Regression,Dataset_457,85.45,Completed
+458,Logistic Regression,Dataset_458,88.93,Completed
+459,Naive Bayes,Dataset_459,76.34,Completed
+460,Logistic Regression,Dataset_460,72.41,Completed
+461,AdaBoost,Dataset_461,82.65,Completed
+462,Decision Tree,Dataset_462,90.81,Completed
+463,Decision Tree,Dataset_463,79.35,Completed
+464,Decision Tree,Dataset_464,72.84,Completed
+465,Linear Regression,Dataset_465,80.76,Completed
+466,Gradient Boosting,Dataset_466,72.58,Completed
+467,XGBoost,Dataset_467,83.59,Completed
+468,SVM,Dataset_468,71.13,Completed
+469,AdaBoost,Dataset_469,91.7,Completed
+470,AdaBoost,Dataset_470,83.69,Completed
+471,Gradient Boosting,Dataset_471,82.03,Completed
+472,Linear Regression,Dataset_472,87.06,Completed
+473,XGBoost,Dataset_473,74.53,Completed
+474,KNN,Dataset_474,77.58,Completed
+475,XGBoost,Dataset_475,90.66,Completed
+476,Random Forest,Dataset_476,76.7,Completed
+477,SVM,Dataset_477,75.47,Completed
+478,XGBoost,Dataset_478,85.98,Completed
+479,Linear Regression,Dataset_479,85.89,Completed
+480,XGBoost,Dataset_480,92.9,Completed
+481,AdaBoost,Dataset_481,70.77,Completed
+482,Linear Regression,Dataset_482,74.08,Completed
+483,Linear Regression,Dataset_483,85.04,Completed
+484,KNN,Dataset_484,90.15,Completed
+485,XGBoost,Dataset_485,91.78,Completed
+486,AdaBoost,Dataset_486,97.95,Completed
+487,Gradient Boosting,Dataset_487,98.15,Completed
+488,XGBoost,Dataset_488,87.4,Completed
+489,Random Forest,Dataset_489,86.62,Completed
+490,Gradient Boosting,Dataset_490,76.59,Completed
+491,SVM,Dataset_491,71.58,Completed
+492,XGBoost,Dataset_492,83.56,Completed
+493,Logistic Regression,Dataset_493,85.38,Completed
+494,AdaBoost,Dataset_494,91.83,Completed
+495,AdaBoost,Dataset_495,77.56,Completed
+496,SVM,Dataset_496,91.04,Completed
+497,Naive Bayes,Dataset_497,89.11,Completed
+498,SVM,Dataset_498,81.97,Completed
+499,Linear Regression,Dataset_499,82.9,Completed
+500,Random Forest,Dataset_500,89.79,Completed
+501,Logistic Regression,Dataset_501,91.05,Completed
+502,KNN,Dataset_502,82.79,Completed
+503,XGBoost,Dataset_503,98.2,Completed
+504,Gradient Boosting,Dataset_504,89.72,Completed
+505,Gradient Boosting,Dataset_505,91.24,Completed
+506,Decision Tree,Dataset_506,96.69,Completed
+507,KNN,Dataset_507,73.3,Completed
+508,Gradient Boosting,Dataset_508,87.82,Completed
+509,Decision Tree,Dataset_509,83.25,Completed
+510,Decision Tree,Dataset_510,91.3,Completed
+511,Decision Tree,Dataset_511,92.32,Completed
+512,Random Forest,Dataset_512,84.42,Completed
+513,SVM,Dataset_513,87.67,Completed
+514,XGBoost,Dataset_514,96.42,Completed
+515,Random Forest,Dataset_515,97.57,Completed
+516,Logistic Regression,Dataset_516,79.54,Completed
+517,SVM,Dataset_517,91.18,Completed
+518,Logistic Regression,Dataset_518,81.99,Completed
+519,Random Forest,Dataset_519,87.57,Completed
+520,Naive Bayes,Dataset_520,76.05,Completed
+521,Logistic Regression,Dataset_521,91.71,Completed
+522,Random Forest,Dataset_522,91.6,Completed
+523,AdaBoost,Dataset_523,80.65,Completed
+524,XGBoost,Dataset_524,88.42,Completed
+525,Decision Tree,Dataset_525,83.85,Completed
+526,Linear Regression,Dataset_526,84.01,Completed
+527,Random Forest,Dataset_527,95.0,Completed
+528,Decision Tree,Dataset_528,71.09,Completed
+529,AdaBoost,Dataset_529,75.29,Completed
+530,Naive Bayes,Dataset_530,80.32,Completed
+531,Linear Regression,Dataset_531,79.88,Completed
+532,Gradient Boosting,Dataset_532,90.88,Completed
+533,AdaBoost,Dataset_533,74.13,Completed
+534,XGBoost,Dataset_534,91.2,Completed
+535,KNN,Dataset_535,84.1,Completed
+536,Logistic Regression,Dataset_536,88.39,Completed
+537,KNN,Dataset_537,83.26,Completed
+538,Linear Regression,Dataset_538,85.93,Completed
+539,Naive Bayes,Dataset_539,93.59,Completed
+540,KNN,Dataset_540,97.69,Completed
+541,Naive Bayes,Dataset_541,73.16,Completed
+542,Gradient Boosting,Dataset_542,98.88,Completed
+543,Logistic Regression,Dataset_543,87.98,Completed
+544,SVM,Dataset_544,83.4,Completed
+545,Random Forest,Dataset_545,80.64,Completed
+546,Naive Bayes,Dataset_546,86.57,Completed
+547,Naive Bayes,Dataset_547,78.3,Completed
+548,Decision Tree,Dataset_548,73.79,Completed
+549,Gradient Boosting,Dataset_549,95.82,Completed
+550,Decision Tree,Dataset_550,78.32,Completed
+551,Logistic Regression,Dataset_551,97.34,Completed
+552,SVM,Dataset_552,86.38,Completed
+553,SVM,Dataset_553,70.78,Completed
+554,AdaBoost,Dataset_554,96.43,Completed
+555,Decision Tree,Dataset_555,86.77,Completed
+556,Logistic Regression,Dataset_556,70.68,Completed
+557,Gradient Boosting,Dataset_557,71.7,Completed
+558,XGBoost,Dataset_558,98.5,Completed
+559,Logistic Regression,Dataset_559,73.41,Completed
+560,Logistic Regression,Dataset_560,73.89,Completed
+561,KNN,Dataset_561,77.07,Completed
+562,Decision Tree,Dataset_562,75.76,Completed
+563,Linear Regression,Dataset_563,70.8,Completed
+564,Gradient Boosting,Dataset_564,90.83,Completed
+565,SVM,Dataset_565,71.15,Completed
+566,Naive Bayes,Dataset_566,82.17,Completed
+567,Gradient Boosting,Dataset_567,92.56,Completed
+568,SVM,Dataset_568,97.57,Completed
+569,XGBoost,Dataset_569,71.16,Completed
+570,Linear Regression,Dataset_570,92.94,Completed
+571,SVM,Dataset_571,70.43,Completed
+572,Naive Bayes,Dataset_572,90.55,Completed
+573,Random Forest,Dataset_573,98.28,Completed
+574,KNN,Dataset_574,95.86,Completed
+575,Random Forest,Dataset_575,96.96,Completed
+576,Naive Bayes,Dataset_576,86.8,Completed
+577,SVM,Dataset_577,90.38,Completed
+578,XGBoost,Dataset_578,81.25,Completed
+579,SVM,Dataset_579,88.4,Completed
+580,Decision Tree,Dataset_580,97.22,Completed
+581,KNN,Dataset_581,71.77,Completed
+582,Random Forest,Dataset_582,80.48,Completed
+583,Logistic Regression,Dataset_583,72.98,Completed
+584,Decision Tree,Dataset_584,70.43,Completed
+585,Linear Regression,Dataset_585,81.42,Completed
+586,AdaBoost,Dataset_586,71.21,Completed
+587,Random Forest,Dataset_587,97.64,Completed
+588,Logistic Regression,Dataset_588,79.8,Completed
+589,Gradient Boosting,Dataset_589,76.14,Completed
+590,Logistic Regression,Dataset_590,82.32,Completed
+591,KNN,Dataset_591,75.26,Completed
+592,AdaBoost,Dataset_592,98.77,Completed
+593,Naive Bayes,Dataset_593,95.57,Completed
+594,AdaBoost,Dataset_594,84.54,Completed
+595,SVM,Dataset_595,70.33,Completed
+596,Linear Regression,Dataset_596,98.06,Completed
+597,XGBoost,Dataset_597,73.1,Completed
+598,KNN,Dataset_598,90.14,Completed
+599,Logistic Regression,Dataset_599,88.63,Completed
+600,Random Forest,Dataset_600,89.29,Completed
+601,AdaBoost,Dataset_601,74.5,Completed
+602,Random Forest,Dataset_602,71.79,Completed
+603,Logistic Regression,Dataset_603,80.13,Completed
+604,Logistic Regression,Dataset_604,82.11,Completed
+605,Decision Tree,Dataset_605,77.1,Completed
+606,Random Forest,Dataset_606,74.14,Completed
+607,Naive Bayes,Dataset_607,95.49,Completed
+608,SVM,Dataset_608,95.17,Completed
+609,XGBoost,Dataset_609,76.46,Completed
+610,Linear Regression,Dataset_610,98.83,Completed
+611,Gradient Boosting,Dataset_611,78.35,Completed
+612,Linear Regression,Dataset_612,78.64,Completed
+613,Random Forest,Dataset_613,77.14,Completed
+614,XGBoost,Dataset_614,78.27,Completed
+615,XGBoost,Dataset_615,82.16,Completed
+616,Decision Tree,Dataset_616,91.25,Completed
+617,Gradient Boosting,Dataset_617,87.39,Completed
+618,KNN,Dataset_618,97.39,Completed
+619,Linear Regression,Dataset_619,75.42,Completed
+620,AdaBoost,Dataset_620,98.44,Completed
+621,AdaBoost,Dataset_621,78.41,Completed
+622,Random Forest,Dataset_622,75.77,Completed
+623,Gradient Boosting,Dataset_623,83.33,Completed
+624,Decision Tree,Dataset_624,70.19,Completed
+625,AdaBoost,Dataset_625,77.45,Completed
+626,Random Forest,Dataset_626,96.34,Completed
+627,AdaBoost,Dataset_627,82.21,Completed
+628,Linear Regression,Dataset_628,73.18,Completed
+629,AdaBoost,Dataset_629,74.69,Completed
+630,SVM,Dataset_630,72.41,Completed
+631,KNN,Dataset_631,93.86,Completed
+632,Logistic Regression,Dataset_632,77.78,Completed
+633,Gradient Boosting,Dataset_633,97.28,Completed
+634,SVM,Dataset_634,93.14,Completed
+635,Naive Bayes,Dataset_635,97.78,Completed
+636,Random Forest,Dataset_636,72.34,Completed
+637,SVM,Dataset_637,87.6,Completed
+638,AdaBoost,Dataset_638,73.37,Completed
+639,Naive Bayes,Dataset_639,80.55,Completed
+640,Gradient Boosting,Dataset_640,70.84,Completed
+641,Naive Bayes,Dataset_641,88.57,Completed
+642,KNN,Dataset_642,72.34,Completed
+643,Decision Tree,Dataset_643,74.58,Completed
+644,Linear Regression,Dataset_644,80.93,Completed
+645,Decision Tree,Dataset_645,78.71,Completed
+646,Logistic Regression,Dataset_646,83.61,Completed
+647,Random Forest,Dataset_647,77.12,Completed
+648,Logistic Regression,Dataset_648,88.43,Completed
+649,AdaBoost,Dataset_649,94.36,Completed
+650,KNN,Dataset_650,95.36,Completed
+651,XGBoost,Dataset_651,71.04,Completed
+652,Linear Regression,Dataset_652,75.8,Completed
+653,Naive Bayes,Dataset_653,71.09,Completed
+654,Random Forest,Dataset_654,87.75,Completed
+655,Random Forest,Dataset_655,86.73,Completed
+656,Gradient Boosting,Dataset_656,86.74,Completed
+657,Gradient Boosting,Dataset_657,72.83,Completed
+658,Decision Tree,Dataset_658,75.34,Completed
+659,SVM,Dataset_659,94.78,Completed
+660,Random Forest,Dataset_660,73.18,Completed
+661,Gradient Boosting,Dataset_661,78.86,Completed
+662,Logistic Regression,Dataset_662,78.06,Completed
+663,AdaBoost,Dataset_663,74.4,Completed
+664,SVM,Dataset_664,98.69,Completed
+665,XGBoost,Dataset_665,73.63,Completed
+666,SVM,Dataset_666,76.35,Completed
+667,Random Forest,Dataset_667,84.81,Completed
+668,XGBoost,Dataset_668,84.89,Completed
+669,AdaBoost,Dataset_669,90.18,Completed
+670,Decision Tree,Dataset_670,78.71,Completed
+671,Logistic Regression,Dataset_671,70.16,Completed
+672,Decision Tree,Dataset_672,86.68,Completed
+673,Logistic Regression,Dataset_673,84.72,Completed
+674,Logistic Regression,Dataset_674,80.12,Completed
+675,Logistic Regression,Dataset_675,91.35,Completed
+676,AdaBoost,Dataset_676,79.67,Completed
+677,AdaBoost,Dataset_677,77.64,Completed
+678,KNN,Dataset_678,86.86,Completed
+679,Random Forest,Dataset_679,78.66,Completed
+680,Gradient Boosting,Dataset_680,79.78,Completed
+681,Random Forest,Dataset_681,96.53,Completed
+682,KNN,Dataset_682,86.31,Completed
+683,Naive Bayes,Dataset_683,78.73,Completed
+684,Naive Bayes,Dataset_684,72.88,Completed
+685,KNN,Dataset_685,95.03,Completed
+686,KNN,Dataset_686,84.62,Completed
+687,Logistic Regression,Dataset_687,96.59,Completed
+688,KNN,Dataset_688,70.97,Completed
+689,Naive Bayes,Dataset_689,83.35,Completed
+690,XGBoost,Dataset_690,85.16,Completed
+691,AdaBoost,Dataset_691,92.6,Completed
+692,XGBoost,Dataset_692,81.82,Completed
+693,Naive Bayes,Dataset_693,88.13,Completed
+694,Random Forest,Dataset_694,92.7,Completed
+695,Decision Tree,Dataset_695,97.1,Completed
+696,XGBoost,Dataset_696,93.5,Completed
+697,Linear Regression,Dataset_697,77.07,Completed
+698,XGBoost,Dataset_698,71.89,Completed
+699,Logistic Regression,Dataset_699,96.81,Completed
+700,Gradient Boosting,Dataset_700,98.3,Completed
+701,Linear Regression,Dataset_701,91.89,Completed
+702,Decision Tree,Dataset_702,85.05,Completed
+703,Linear Regression,Dataset_703,71.19,Completed
+704,Linear Regression,Dataset_704,87.76,Completed
+705,Linear Regression,Dataset_705,98.82,Completed
+706,Linear Regression,Dataset_706,72.82,Completed
+707,Gradient Boosting,Dataset_707,77.0,Completed
+708,Random Forest,Dataset_708,96.04,Completed
+709,Gradient Boosting,Dataset_709,97.02,Completed
+710,Linear Regression,Dataset_710,78.57,Completed
+711,SVM,Dataset_711,85.34,Completed
+712,XGBoost,Dataset_712,96.82,Completed
+713,AdaBoost,Dataset_713,85.3,Completed
+714,Decision Tree,Dataset_714,79.45,Completed
+715,XGBoost,Dataset_715,98.49,Completed
+716,XGBoost,Dataset_716,97.95,Completed
+717,AdaBoost,Dataset_717,73.21,Completed
+718,Decision Tree,Dataset_718,84.9,Completed
+719,SVM,Dataset_719,89.57,Completed
+720,Gradient Boosting,Dataset_720,75.3,Completed
+721,Decision Tree,Dataset_721,93.74,Completed
+722,SVM,Dataset_722,75.37,Completed
+723,Random Forest,Dataset_723,85.07,Completed
+724,XGBoost,Dataset_724,96.7,Completed
+725,Random Forest,Dataset_725,73.19,Completed
+726,Random Forest,Dataset_726,97.98,Completed
+727,Gradient Boosting,Dataset_727,97.54,Completed
+728,KNN,Dataset_728,84.12,Completed
+729,KNN,Dataset_729,72.5,Completed
+730,Logistic Regression,Dataset_730,90.88,Completed
+731,AdaBoost,Dataset_731,84.16,Completed
+732,XGBoost,Dataset_732,74.97,Completed
+733,AdaBoost,Dataset_733,73.9,Completed
+734,XGBoost,Dataset_734,92.85,Completed
+735,XGBoost,Dataset_735,82.2,Completed
+736,Linear Regression,Dataset_736,75.0,Completed
+737,SVM,Dataset_737,98.22,Completed
+738,AdaBoost,Dataset_738,83.39,Completed
+739,Linear Regression,Dataset_739,75.94,Completed
+740,Logistic Regression,Dataset_740,75.3,Completed
+741,Gradient Boosting,Dataset_741,81.73,Completed
+742,XGBoost,Dataset_742,93.57,Completed
+743,SVM,Dataset_743,87.1,Completed
+744,Logistic Regression,Dataset_744,82.27,Completed
+745,Gradient Boosting,Dataset_745,97.8,Completed
+746,AdaBoost,Dataset_746,85.73,Completed
+747,AdaBoost,Dataset_747,83.74,Completed
+748,Naive Bayes,Dataset_748,72.14,Completed
+749,Random Forest,Dataset_749,85.57,Completed
+750,Random Forest,Dataset_750,76.32,Completed
+751,KNN,Dataset_751,86.88,Completed
+752,SVM,Dataset_752,87.37,Completed
+753,Naive Bayes,Dataset_753,75.2,Completed
+754,XGBoost,Dataset_754,77.47,Completed
+755,Gradient Boosting,Dataset_755,87.2,Completed
+756,SVM,Dataset_756,91.1,Completed
+757,Logistic Regression,Dataset_757,70.73,Completed
+758,Linear Regression,Dataset_758,75.13,Completed
+759,AdaBoost,Dataset_759,72.29,Completed
+760,SVM,Dataset_760,77.74,Completed
+761,KNN,Dataset_761,81.81,Completed
+762,XGBoost,Dataset_762,76.58,Completed
+763,Logistic Regression,Dataset_763,87.83,Completed
+764,Random Forest,Dataset_764,80.58,Completed
+765,Linear Regression,Dataset_765,83.48,Completed
+766,AdaBoost,Dataset_766,93.66,Completed
+767,Linear Regression,Dataset_767,92.4,Completed
+768,Gradient Boosting,Dataset_768,82.22,Completed
+769,Random Forest,Dataset_769,88.53,Completed
+770,Gradient Boosting,Dataset_770,86.27,Completed
+771,Linear Regression,Dataset_771,96.65,Completed
+772,Random Forest,Dataset_772,75.84,Completed
+773,SVM,Dataset_773,95.82,Completed
+774,Logistic Regression,Dataset_774,85.33,Completed
+775,Naive Bayes,Dataset_775,83.79,Completed
+776,Random Forest,Dataset_776,77.67,Completed
+777,SVM,Dataset_777,91.29,Completed
+778,Linear Regression,Dataset_778,96.59,Completed
+779,Gradient Boosting,Dataset_779,85.61,Completed
+780,Linear Regression,Dataset_780,70.67,Completed
+781,Naive Bayes,Dataset_781,85.63,Completed
+782,Decision Tree,Dataset_782,98.21,Completed
+783,SVM,Dataset_783,84.6,Completed
+784,AdaBoost,Dataset_784,96.95,Completed
+785,SVM,Dataset_785,80.34,Completed
+786,Naive Bayes,Dataset_786,86.92,Completed
+787,AdaBoost,Dataset_787,74.54,Completed
+788,Logistic Regression,Dataset_788,76.63,Completed
+789,Linear Regression,Dataset_789,82.19,Completed
+790,XGBoost,Dataset_790,80.44,Completed
+791,XGBoost,Dataset_791,78.24,Completed
+792,Linear Regression,Dataset_792,95.01,Completed
+793,XGBoost,Dataset_793,78.63,Completed
+794,Gradient Boosting,Dataset_794,92.35,Completed
+795,AdaBoost,Dataset_795,77.61,Completed
+796,SVM,Dataset_796,87.18,Completed
+797,Naive Bayes,Dataset_797,85.58,Completed
+798,XGBoost,Dataset_798,82.45,Completed
+799,Linear Regression,Dataset_799,83.82,Completed
+800,SVM,Dataset_800,90.29,Completed
+801,Naive Bayes,Dataset_801,80.35,Completed
+802,KNN,Dataset_802,73.02,Completed
+803,Decision Tree,Dataset_803,82.97,Completed
+804,KNN,Dataset_804,72.19,Completed
+805,Gradient Boosting,Dataset_805,86.28,Completed
+806,SVM,Dataset_806,75.55,Completed
+807,Naive Bayes,Dataset_807,71.11,Completed
+808,Decision Tree,Dataset_808,95.06,Completed
+809,Naive Bayes,Dataset_809,92.56,Completed
+810,Random Forest,Dataset_810,88.2,Completed
+811,Naive Bayes,Dataset_811,94.41,Completed
+812,XGBoost,Dataset_812,89.42,Completed
+813,Decision Tree,Dataset_813,90.65,Completed
+814,Logistic Regression,Dataset_814,79.65,Completed
+815,XGBoost,Dataset_815,78.8,Completed
+816,AdaBoost,Dataset_816,89.55,Completed
+817,Gradient Boosting,Dataset_817,78.26,Completed
+818,Naive Bayes,Dataset_818,88.6,Completed
+819,KNN,Dataset_819,94.12,Completed
+820,Random Forest,Dataset_820,83.79,Completed
+821,AdaBoost,Dataset_821,98.78,Completed
+822,Gradient Boosting,Dataset_822,76.99,Completed
+823,Logistic Regression,Dataset_823,85.95,Completed
+824,KNN,Dataset_824,76.08,Completed
+825,Naive Bayes,Dataset_825,90.19,Completed
+826,Naive Bayes,Dataset_826,80.24,Completed
+827,SVM,Dataset_827,71.51,Completed
+828,Linear Regression,Dataset_828,83.35,Completed
+829,KNN,Dataset_829,94.84,Completed
+830,Decision Tree,Dataset_830,88.78,Completed
+831,Naive Bayes,Dataset_831,97.97,Completed
+832,Random Forest,Dataset_832,71.92,Completed
+833,KNN,Dataset_833,86.58,Completed
+834,XGBoost,Dataset_834,88.08,Completed
+835,Random Forest,Dataset_835,87.85,Completed
+836,Linear Regression,Dataset_836,73.8,Completed
+837,Gradient Boosting,Dataset_837,95.48,Completed
+838,XGBoost,Dataset_838,86.28,Completed
+839,KNN,Dataset_839,76.36,Completed
+840,XGBoost,Dataset_840,93.26,Completed
+841,SVM,Dataset_841,92.15,Completed
+842,XGBoost,Dataset_842,94.9,Completed
+843,SVM,Dataset_843,85.32,Completed
+844,Logistic Regression,Dataset_844,85.26,Completed
+845,XGBoost,Dataset_845,89.34,Completed
+846,XGBoost,Dataset_846,94.86,Completed
+847,Gradient Boosting,Dataset_847,74.32,Completed
+848,Logistic Regression,Dataset_848,71.15,Completed
+849,Gradient Boosting,Dataset_849,88.84,Completed
+850,Decision Tree,Dataset_850,91.47,Completed
+851,KNN,Dataset_851,75.95,Completed
+852,Decision Tree,Dataset_852,76.73,Completed
+853,KNN,Dataset_853,96.75,Completed
+854,Gradient Boosting,Dataset_854,95.42,Completed
+855,Decision Tree,Dataset_855,74.16,Completed
+856,Naive Bayes,Dataset_856,76.48,Completed
+857,XGBoost,Dataset_857,70.79,Completed
+858,SVM,Dataset_858,73.66,Completed
+859,Linear Regression,Dataset_859,80.94,Completed
+860,AdaBoost,Dataset_860,91.96,Completed
+861,Linear Regression,Dataset_861,95.48,Completed
+862,XGBoost,Dataset_862,87.37,Completed
+863,Gradient Boosting,Dataset_863,86.03,Completed
+864,Random Forest,Dataset_864,73.6,Completed
+865,Linear Regression,Dataset_865,86.55,Completed
+866,SVM,Dataset_866,79.37,Completed
+867,Random Forest,Dataset_867,79.41,Completed
+868,Logistic Regression,Dataset_868,78.23,Completed
+869,Naive Bayes,Dataset_869,78.32,Completed
+870,Random Forest,Dataset_870,85.75,Completed
+871,AdaBoost,Dataset_871,95.62,Completed
+872,Random Forest,Dataset_872,85.63,Completed
+873,Random Forest,Dataset_873,89.22,Completed
+874,Linear Regression,Dataset_874,76.1,Completed
+875,Random Forest,Dataset_875,98.24,Completed
+876,Naive Bayes,Dataset_876,91.84,Completed
+877,XGBoost,Dataset_877,75.55,Completed
+878,Naive Bayes,Dataset_878,85.26,Completed
+879,Logistic Regression,Dataset_879,93.9,Completed
+880,Logistic Regression,Dataset_880,94.84,Completed
+881,Logistic Regression,Dataset_881,75.39,Completed
+882,KNN,Dataset_882,80.28,Completed
+883,XGBoost,Dataset_883,75.34,Completed
+884,XGBoost,Dataset_884,70.63,Completed
+885,KNN,Dataset_885,76.31,Completed
+886,Decision Tree,Dataset_886,81.31,Completed
+887,Linear Regression,Dataset_887,72.23,Completed
+888,Naive Bayes,Dataset_888,80.0,Completed
+889,KNN,Dataset_889,93.36,Completed
+890,Naive Bayes,Dataset_890,80.94,Completed
+891,SVM,Dataset_891,71.32,Completed
+892,Naive Bayes,Dataset_892,86.63,Completed
+893,Decision Tree,Dataset_893,77.26,Completed
+894,KNN,Dataset_894,87.45,Completed
+895,XGBoost,Dataset_895,91.31,Completed
+896,XGBoost,Dataset_896,92.26,Completed
+897,Linear Regression,Dataset_897,71.07,Completed
+898,SVM,Dataset_898,91.46,Completed
+899,Linear Regression,Dataset_899,91.99,Completed
+900,Logistic Regression,Dataset_900,97.7,Completed
+901,Linear Regression,Dataset_901,81.44,Completed
+902,XGBoost,Dataset_902,85.42,Completed
+903,Linear Regression,Dataset_903,73.73,Completed
+904,KNN,Dataset_904,86.86,Completed
+905,SVM,Dataset_905,76.1,Completed
+906,Decision Tree,Dataset_906,70.88,Completed
+907,Decision Tree,Dataset_907,89.32,Completed
+908,Linear Regression,Dataset_908,76.83,Completed
+909,Logistic Regression,Dataset_909,78.84,Completed
+910,Logistic Regression,Dataset_910,89.66,Completed
+911,Gradient Boosting,Dataset_911,74.08,Completed
+912,KNN,Dataset_912,97.6,Completed
+913,Decision Tree,Dataset_913,79.96,Completed
+914,KNN,Dataset_914,78.5,Completed
+915,Linear Regression,Dataset_915,91.2,Completed
+916,Decision Tree,Dataset_916,95.45,Completed
+917,Logistic Regression,Dataset_917,89.45,Completed
+918,Decision Tree,Dataset_918,85.51,Completed
+919,Decision Tree,Dataset_919,82.45,Completed
+920,Gradient Boosting,Dataset_920,89.7,Completed
+921,AdaBoost,Dataset_921,73.27,Completed
+922,Random Forest,Dataset_922,97.31,Completed
+923,Gradient Boosting,Dataset_923,94.42,Completed
+924,Linear Regression,Dataset_924,78.36,Completed
+925,Naive Bayes,Dataset_925,75.38,Completed
+926,SVM,Dataset_926,98.93,Completed
+927,KNN,Dataset_927,97.55,Completed
+928,XGBoost,Dataset_928,98.6,Completed
+929,KNN,Dataset_929,77.47,Completed
+930,Linear Regression,Dataset_930,86.22,Completed
+931,SVM,Dataset_931,95.48,Completed
+932,SVM,Dataset_932,72.31,Completed
+933,KNN,Dataset_933,85.66,Completed
+934,Random Forest,Dataset_934,93.22,Completed
+935,AdaBoost,Dataset_935,76.26,Completed
+936,Decision Tree,Dataset_936,94.66,Completed
+937,Decision Tree,Dataset_937,73.48,Completed
+938,Naive Bayes,Dataset_938,90.59,Completed
+939,Naive Bayes,Dataset_939,97.18,Completed
+940,Logistic Regression,Dataset_940,85.9,Completed
+941,Random Forest,Dataset_941,73.03,Completed
+942,KNN,Dataset_942,98.81,Completed
+943,Decision Tree,Dataset_943,83.74,Completed
+944,Decision Tree,Dataset_944,93.91,Completed
+945,AdaBoost,Dataset_945,86.26,Completed
+946,Naive Bayes,Dataset_946,92.74,Completed
+947,Random Forest,Dataset_947,92.56,Completed
+948,AdaBoost,Dataset_948,76.33,Completed
+949,KNN,Dataset_949,81.43,Completed
+950,SVM,Dataset_950,77.42,Completed
+951,Linear Regression,Dataset_951,97.32,Completed
+952,Decision Tree,Dataset_952,87.12,Completed
+953,XGBoost,Dataset_953,96.25,Completed
+954,Logistic Regression,Dataset_954,81.76,Completed
+955,Gradient Boosting,Dataset_955,98.78,Completed
+956,XGBoost,Dataset_956,78.41,Completed
+957,Logistic Regression,Dataset_957,97.46,Completed
+958,SVM,Dataset_958,72.57,Completed
+959,Random Forest,Dataset_959,94.54,Completed
+960,KNN,Dataset_960,90.22,Completed
+961,Gradient Boosting,Dataset_961,84.47,Completed
+962,XGBoost,Dataset_962,90.8,Completed
+963,Decision Tree,Dataset_963,72.49,Completed
+964,Random Forest,Dataset_964,81.16,Completed
+965,Linear Regression,Dataset_965,97.89,Completed
+966,Naive Bayes,Dataset_966,70.82,Completed
+967,Naive Bayes,Dataset_967,75.36,Completed
+968,Linear Regression,Dataset_968,97.22,Completed
+969,Random Forest,Dataset_969,92.48,Completed
+970,Decision Tree,Dataset_970,91.54,Completed
+971,Linear Regression,Dataset_971,77.44,Completed
+972,AdaBoost,Dataset_972,78.83,Completed
+973,KNN,Dataset_973,83.25,Completed
+974,Decision Tree,Dataset_974,70.99,Completed
+975,SVM,Dataset_975,86.35,Completed
+976,SVM,Dataset_976,70.75,Completed
+977,XGBoost,Dataset_977,89.69,Completed
+978,Decision Tree,Dataset_978,76.05,Completed
+979,Naive Bayes,Dataset_979,87.22,Completed
+980,AdaBoost,Dataset_980,71.51,Completed
+981,Decision Tree,Dataset_981,73.76,Completed
+982,Gradient Boosting,Dataset_982,91.86,Completed
+983,Gradient Boosting,Dataset_983,70.35,Completed
+984,Random Forest,Dataset_984,79.11,Completed
+985,AdaBoost,Dataset_985,88.2,Completed
+986,AdaBoost,Dataset_986,87.72,Completed
+987,AdaBoost,Dataset_987,71.77,Completed
+988,Decision Tree,Dataset_988,73.56,Completed
+989,AdaBoost,Dataset_989,84.77,Completed
+990,SVM,Dataset_990,82.78,Completed
+991,SVM,Dataset_991,93.66,Completed
+992,KNN,Dataset_992,82.12,Completed
+993,Gradient Boosting,Dataset_993,93.07,Completed
+994,AdaBoost,Dataset_994,79.99,Completed
+995,Linear Regression,Dataset_995,93.13,Completed
+996,KNN,Dataset_996,85.43,Completed
+997,Decision Tree,Dataset_997,78.6,Completed
+998,AdaBoost,Dataset_998,81.25,Completed
+999,Random Forest,Dataset_999,71.04,Completed
+1000,AdaBoost,Dataset_1000,70.73,Completed
